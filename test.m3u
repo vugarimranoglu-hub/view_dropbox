@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🚦❄️18.12.2026|20-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️19.12.2026|12-45|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -387,112 +387,6 @@ http://185.46.16.239:8000/Match_Nash_Sport
 http://185.46.16.239:8000/Match_Igra
 #EXTINF:-1 group-title="Инет",Бокс ТВ
 http://185.46.16.239:8000/Eurosport_1
-
-
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Шоу Бенни Хилла
-https://lbgo.bozztv.com/07/ushba62/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мистер Бин
-https://lbgo.bozztv.com/07/ushba45/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Маша и медведь
-https://lbgo.bozztv.com/07/ushba79/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мультфильмы
-https://lbgo.bozztv.com/07/ushba80/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Танцы 1
-https://lbgo.bozztv.com/07/ushba98/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Танцы 2
-https://lbgo.bozztv.com/07/ushba97/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Танцы 3
-https://lbgo.bozztv.com/07/ushba56/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Тик Ток
-https://lbgo.bozztv.com/07/ushba61/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Gameplay трейлеры
-https://lbgo.bozztv.com/07/ushba44/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Спорт
-https://lbgo.bozztv.com/07/ushba46/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Овертайм
-https://lbgo.bozztv.com/07/ushba55/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 1
-https://lbgo.bozztv.com/07/ushba82/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 2
-https://lbgo.bozztv.com/07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 3
-https://lbgo.bozztv.com/07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 4
-https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 5
-https://lbgo.bozztv.com/07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 6
-https://lbgo.bozztv.com/07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 7
-https://lbgo.bozztv.com/07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 8
-https://lbgo.bozztv.com/07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 9
-https://lbgo.bozztv.com/07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 10
-https://lbgo.bozztv.com/07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 11
-https://lbgo.bozztv.com/07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 12
-https://lbgo.bozztv.com/07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 13
-https://lbgo.bozztv.com/07/ushba64/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 14
-https://lbgo.bozztv.com/07/ushba65/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision
-https://lbgo.bozztv.com/07/ushba-rvision/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Motor
-https://lbgo.bozztv.com/07/ushba-rvisionmotor/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Кинопанорама
-https://lbgo.bozztv.com/07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Movies
-https://lbgo.bozztv.com/07/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Classic
-https://lbgo.bozztv.com/07/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 1
-https://lbgo.bozztv.com/07/ushba-t1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 2
-https://lbgo.bozztv.com/07/ushba-t2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 3
-https://lbgo.bozztv.com/07/ushba-t3/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 4
-https://lbgo.bozztv.com/07/ushba-t4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 6
-https://lbgo.bozztv.com/07/ushba-monj/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 7
-https://lbgo.bozztv.com/07/ushba-m3/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 8
-https://lbgo.bozztv.com/07/ushba66/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 9
-https://lbgo.bozztv.com/07/ushba-RogerWaters/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 10
-https://lbgo.bozztv.com/07/ushba-t5/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 11
-https://lbgo.bozztv.com/07/ushba-m2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Blues Music
-https://lbgo.bozztv.com/07/ushba0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Midnight Lust Music
-https://lbgo.bozztv.com/07/ushba-midnightlustmusic/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Mafia
-https://lbgo.bozztv.com/07/ushba-mafia/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Kpop Play TV
-https://lbgo.bozztv.com/07/ushba-m4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 1
-https://lbgo.bozztv.com/07/ushba-t8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 2
-https://lbgo.bozztv.com/07/ushba-m6/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 3
-https://lbgo.bozztv.com/07/ushba-m7/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 4
-https://lbgo.bozztv.com/07/ushba-m8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 5
-https://lbgo.bozztv.com/07/ushba-m9/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 6
-https://lbgo.bozztv.com/07/ushba-m1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Fashion TV
-https://lbgo.bozztv.com/07/ushba93/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Ai Video
-https://lbgo.bozztv.com/07/ushba-aivideo/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://www.cityeden.info/logotv/kinoazija_logotip.png" tvg-id="cityedem-kinoazia" group-title="Кинозал Сити Эдем", Сити Эдем - КиноАзия
@@ -2658,6 +2552,70 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Tест-17-08",Navo
 http://185.121.1.163:8083/Navo/index.m3u8
+
+
+#EXTINF:-1 group-title="ТЕСТ-19-12",Amedia 1
+http://185.249.173.133:3333/play/a07i/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",TV XXI
+http://185.249.173.133:3333/play/a09n/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Zee Russia
+http://185.249.173.133:3333/play/a08y/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",FilmBox
+http://185.249.173.133:3333/play/a08s/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Star Cinema
+http://185.249.173.133:3333/play/a0a9/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Star Family
+http://185.249.173.133:3333/play/a0a8/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju TV1000
+http://185.249.173.133:3333/play/a0b2/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju TV1000 action
+http://185.249.173.133:3333/play/a0b1/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju TV1000 р
+http://185.249.173.133:3333/play/a0b0/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Comedy
+http://185.249.173.133:3333/play/a073/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Megahit
+http://185.249.173.133:3333/play/a0ao/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Premiere
+http://185.249.173.133:3333/play/a071/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Serial
+http://185.249.173.133:3333/play/a07c/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Кино 24
+http://185.249.173.133:3333/play/a09p/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Кино ТВ HD
+http://185.249.173.133:3333/play/a07a/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",НСТВ
+http://185.249.173.133:3333/play/a09r/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Planet
+http://185.249.173.133:3333/play/a07b/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju Explore
+http://185.249.173.133:3333/play/a0b3/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju Nature
+http://185.249.173.133:3333/play/a0b5/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Наука
+http://185.249.173.133:3333/play/a09l/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Дикий
+http://185.249.173.133:3333/play/a0ak/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Живи активно HD
+http://185.249.173.133:3333/play/a08l/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Загородная жизнь
+http://185.249.173.133:3333/play/a07q/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Моя Планета
+http://185.249.173.133:3333/play/a09m/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Мужской
+http://185.249.173.133:3333/play/a07p/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Детский Мир
+http://185.249.173.133:3333/play/a07w/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Мульт
+http://185.249.173.133:3333/play/a09o/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Мультиландия
+http://185.249.173.133:3333/play/a0ae/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Матч ТВ
+http://185.249.173.133:3333/play/a0as/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Sport Plus Kazakhstan
+http://185.249.173.133:3333/play/a0c0/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",QAZSPORT HD
+http://185.249.173.133:3333/play/a03j/index.m3u8
 
 
 #EXTINF:-1 group-title="Армения test🇦🇲",VIJU TV 1000 HD 
