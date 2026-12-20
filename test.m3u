@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🚦❄️20.12.2026|06-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️20.12.2026|08-55|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -5060,3 +5060,82 @@ https://kgtv.online/live/1vbl08oct2/index.m3u8
 https://kgtv.online/live/4y8tli9oj3/master.m3u8
 #EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1784480207/ge3k4tie4i65obkvmgpw.jpg",TRT Müzik
 https://kgtv.online/live/c7rd14cojp/master.m3u8
+
+
+#EXTINF:0,Yosso TV Grand
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-GRAND/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb481" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV VHS" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-vhs.png",Yosso TV VHS
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-VHS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb462" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Kids" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-kids.png",Yosso TV Kids
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-KIDS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb470" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV NEW Кино" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-newkino.png",Yosso TV NEW Кино
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-NEW/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb465" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Мелодрама" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-melodrama.png",Yosso TV Мелодрама
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-Melodrama/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb472" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Русские фильмы" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-rusfilm.png",Yosso TV Русские фильмы
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-RUS/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb476" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Советские фильмы" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-sovfilm.png",Yosso TV Советские фильмы
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-SSSR/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb468" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Наше Детское" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-detskoe.png",Yosso TV Наше Детское
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-DETSKOE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb475" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Союзмульт" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-soyuzmult.png",Yosso TV Союзмульт
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-MULT/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb479" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Трагичное" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-tragic.png",Yosso TV Трагичное
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-TRAGIC/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb482" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Забавное" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-zabavnoe.png",Yosso TV Забавное
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/Y-ZABAVNOE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb458" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV BEST" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-best.png",Yosso TV BEST
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-BEST/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb464" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Ковбойское" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-cowboy.png",Yosso TV Ковбойское
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-KOWBOY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb456" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Adrenaline" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-adrenaline.png",Yosso TV Adrenaline
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-ADRENALINE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb471" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Oblivion" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-oblivion.png",Yosso TV Oblivion
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/Y-OBLIVION/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb457" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Adventure" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-adventure.png",Yosso TV Adventure
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-ADVENTURE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb478" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Thriller" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-thriller.png",Yosso TV Thriller
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-THRILLER/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb455" catchup="flussonic" catchup-days="3" tvg-name="Yosso 4K" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-4k.png",Yosso 4K
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-4K/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb452" catchup="flussonic" catchup-days="3" tvg-name="C-Marvel HD" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/marvel.png",C-Marvel HD
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-C-MARVEL/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1099" catchup="flussonic" catchup-days="3" tvg-name="C-Cartoon HD" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/cartoon.png",C-Cartoon HD
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-C-CARTOON/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb450" catchup="flussonic" catchup-days="3" tvg-name="C-Inquest HD" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/c-inquest.png",C-Inquest HD
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/C-INQUEST1/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb447" catchup="flussonic" catchup-days="3" tvg-name="C-Comedy HD" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/ccomedy.png",C-Comedy HD
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/C-IIICOMEDYIII/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb448" catchup="flussonic" catchup-days="3" tvg-name="C-History HD" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso/c-history.png",C-History HD
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/Y-C-HISTORY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb477" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Советские фильмы 4K" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-sssr_4K.png",Yosso TV Советские фильмы 4K
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-SSSR_4K/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb459" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Disney" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-disney.png",Yosso TV Disney
+#EXTGRP:Кинозалы
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-DISNEY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb469" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Netflix" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-netflix.png",Yosso TV Netflix
+
