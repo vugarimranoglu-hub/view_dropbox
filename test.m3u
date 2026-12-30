@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️29.12.2026|04-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️30.12.2026|08-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -4359,3 +4359,329 @@ http://91.205.196.18:8000/play/a02w
 #EXTINF:-1 group-title="SMAYL",VIASAT SPORT
 http://91.205.196.18:8000/play/a02y
 
+http://bethoven.af-stream.com:8080/s/bhibwbye/tvp-info-pl-hd/video.m3u8
+#EXTINF:0 group-title="Новости" tvg-id="polsat-news-pl-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/cf49361000865282043d5853d1ada7c8.png" tvg-rec="0" catchup-days="0",Polsat News HD
+#EXTGRP:Новости
+http://bethoven.af-stream.com:8080/s/bhibwbye/polsat-news-pl-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinopremiera-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/kinopremiera-hd.png" tvg-rec="7" catchup-days="7",Кинопремьера HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinopremiera-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kino-premium-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/kino-premium-hd.png" tvg-rec="7" catchup-days="7",Премиальное HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kino-premium-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="ostrosujetnoe-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/ostrosujetnoe-hd.png" tvg-rec="7" catchup-days="7",Остросюжетное HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/ostrosujetnoe-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="hit-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/39614c6364ef51682293f4250c5d26f0.png" tvg-rec="7" catchup-days="7",Хит HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/hit-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinohit-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/e60d2f15812068ee6d8262c62cf50b7a.png" tvg-rec="7" catchup-days="7",Кинохит HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinohit-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinomix-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/kinomix-hd.png" tvg-rec="7" catchup-days="7",Киномикс HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinomix-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinosemja-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/962a01e8bd873b1a6a3def86e692d6e0.png" tvg-rec="7" catchup-days="7",Киносемья HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinosemja-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinosvidanije-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/d5f1546d86e40ae008a397153bc882e3.png" tvg-rec="7" catchup-days="7",Киносвидание HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinosvidanije-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="mnogo-tv-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/11067a2d3837ea87772fa1dc4df72bad.png" tvg-rec="7" catchup-days="7",Киносерия HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/mnogo-tv-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinopokaz-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/6476ad9d49e51d15a5485e98e525ff07.png" tvg-rec="7" catchup-days="7",Кинопоказ HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinopokaz-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="blokbaster-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/dc4aa423b9fa1fac1ece42e2da5b8295.png" tvg-rec="7" catchup-days="7",Блокбастер HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/blokbaster-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="boeviki-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/a577cff51466bd5516b8ea6513da08da.png" tvg-rec="7" catchup-days="7",Боевики HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/boeviki-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="nash-kinopokaz-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/55aada8233e6cb0cc1347d8cc34a21be.png" tvg-rec="7" catchup-days="7",Наш Кинопоказ HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/nash-kinopokaz-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="nash-kinoroman-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/94f6f9dc05e680af446947572ab3c4d0.png" tvg-rec="7" catchup-days="7",Душевное HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/nash-kinoroman-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="nash-detektiv-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/1d58cbd9cda982d9e1657319950e147d.png" tvg-rec="7" catchup-days="7",Наше HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/nash-detektiv-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="nashe-lubimoe-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/nashe-lubimoe-hd.png" tvg-rec="7" catchup-days="7",Любимое HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/nashe-lubimoe-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="vip-premiere-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/849410118c37918c59d3d120d95c059a.png" tvg-rec="7" catchup-days="7",Viju+ premiere HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/vip-premiere-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="vip-megahit-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/8324d3930c283acadd09e76f08266538.png" tvg-rec="7" catchup-days="7",Viju+ megahit HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/vip-megahit-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="vip-comedy-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/3c3616be01893754ebd1d7845caa5b97.png" tvg-rec="7" catchup-days="7",Viju+ comedy HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/vip-comedy-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="vip-serial-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/68d1c26f9292103ca6be308c4c89dbc7.png" tvg-rec="7" catchup-days="7",Viju+ serial HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/vip-serial-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="tv1000-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/2d12f7d3ecb24a2c556185993219e92b.png" tvg-rec="7" catchup-days="7",Viju TV1000 HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/tv1000-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="tv1000-action-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/b82d8d9ae5e7d584da4564c63224ff9a.png" tvg-rec="7" catchup-days="7",Viju TV1000 action HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/tv1000-action-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="tv1000-russkoje-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/d5d74b5e39481120e2233ff7aeb02c3f.png" tvg-rec="7" catchup-days="7",Viju TV1000 русское HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/tv1000-russkoje-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="viju-tv1000-nowella-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/5207c78810ac09578ec215a35e809d6e.png" tvg-rec="7" catchup-days="7",Viju TV1000 новелла HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/viju-tv1000-nowella-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="viju-tv1000-romantica-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/2248910fa5047319db69708aea87e9a5.png" tvg-rec="7" catchup-days="7",Viju TV1000 Romantica HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/viju-tv1000-romantica-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="viasat-kino" tvg-logo="https://af-play.com/storage/images/channel_logos/b2b262289354e3c99a4f7488e03fd483.png" tvg-rec="7" catchup-days="7",Viasat Kino
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/viasat-kino/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="viasat-kino-action" tvg-logo="https://af-play.com/storage/images/channel_logos/c3ffece6dbf277101c3952e265598fa1.png" tvg-rec="7" catchup-days="7",Viasat Kino Action
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/viasat-kino-action/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="tv1000-world-kino-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/a17bae8419f3f743681b0d3711f456d4.png" tvg-rec="7" catchup-days="7",Viasat Kino World HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/tv1000-world-kino-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="viasat-serial-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/5cccbf1530f5f93c643b0c1803b7cb73.png" tvg-rec="7" catchup-days="7",Viasat Serial HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/viasat-serial-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="mgm-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/mgm-hd.png" tvg-rec="7" catchup-days="7",Hollywood HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/mgm-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kino-tv-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/kino-tv-hd.png" tvg-rec="7" catchup-days="7",Кино ТВ HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kino-tv-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinojam1-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/35776c65759a61d3680cc6a90045a870.png" tvg-rec="7" catchup-days="7",Kinojam 1 HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinojam1-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinojam2-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/22a859be39202a40ade8ce270bce0c4f.png" tvg-rec="7" catchup-days="7",Kinojam 2 HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinojam2-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinojam3-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/633b82a0d6e14462f1e3bd2b0193f62f.png" tvg-rec="7" catchup-days="7",Kinojam 3 HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinojam3-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="family-jam-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/bc54a4cbb44565a334fd2f19623c4f19.png" tvg-rec="7" catchup-days="7",Family Jam HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/family-jam-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="detective-jam-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/e8f1ec3596cc7f65cab0fabd3034054c.png" tvg-rec="7" catchup-days="7",Detective Jam HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/detective-jam-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinoliving-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/bd41529cb40bf8bdde43a46ac026d5ac.png" tvg-rec="7" catchup-days="7",KinoLiving HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinoliving-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kion-hit-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/cabfba4b4f533b2ccb2040d799cf2753.png" tvg-rec="7" catchup-days="7",KION Хит HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kion-hit-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="start-world-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/ff7ce4c1c134e6b8fb7432f3f4bd4fe6.png" tvg-rec="7" catchup-days="7",Start World HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/start-world-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="start-air-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/46bffd4afc6ef6c8b19dfe9f8b0165f8.png" tvg-rec="7" catchup-days="7",Start Air HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/start-air-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="plan-b-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/20ce8cce08ec0b2aa88488345cb881cf.png" tvg-rec="7" catchup-days="7",Plan B HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/plan-b-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="legenda-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/8610f249feb39e198548bc7158691508.png" tvg-rec="7" catchup-days="7",Легенда HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/legenda-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="4ever-cinema-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/4b6c4032b1091f962b42a96951160cf6.png" tvg-rec="7" catchup-days="7",4ever Cinema HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/4ever-cinema-ua-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="4ever-drama-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/138611d47f200f2b003fa4bcc83c8970.png" tvg-rec="7" catchup-days="7",4ever Drama HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/4ever-drama-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="4ever-theater-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/fc09c45e199f55a38f121307cefbc8ea.png" tvg-rec="7" catchup-days="7",4ever Theater HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/4ever-theater-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinokult-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/b68d0cf94376db951ab9c220156c8683.png" tvg-rec="7" catchup-days="7",КиноКульт HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinokult-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kineko-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/c74c65b78b00c6ae11f9324e5f9dc379.png" tvg-rec="7" catchup-days="7",Кинеко HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kineko-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="evrokino-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/evrokino-hd.png" tvg-rec="7" catchup-days="7",Еврокино HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/evrokino-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="flix-snip-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/e1dd69697a68013f4bcb88867d86cf57.png" tvg-rec="7" catchup-days="7",Flix Snip HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/flix-snip-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="911-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/5e9280a43725e0b7d80032f79606623e.png" tvg-rec="7" catchup-days="7",9-1-1 HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/911-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="egoist-tv-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/7362a2e3eeec0262980ddf68c00133de.png" tvg-rec="7" catchup-days="7",SHOT TV HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/egoist-tv-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="vhska-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/9a13674c0cfcbffb9e649cf579546d89.png" tvg-rec="7" catchup-days="7",VHS-ка HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/vhska-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="vhs-serial-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/170d3d69d921667a2c82aa0244791cae.png" tvg-rec="7" catchup-days="7",VHS Сериал HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/vhs-serial-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="muzhskoe-kino-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/muzhskoe-kino-hd.png" tvg-rec="7" catchup-days="7",МУЖСКОЕ КИНО HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/muzhskoe-kino-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="nashe-muzshkoe-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/a1e2a26371c6f1fc3579c7f87ea3a294.png" tvg-rec="7" catchup-days="7",Наше Мужское HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/nashe-muzshkoe-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="trash-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/fb47c1b5a115804cf2b81c400159aca1.png" tvg-rec="7" catchup-days="7",Trash HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/trash-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="strashnoe-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/d2fcbd1e3ca1f75ad0838ae1cae2ba51.png" tvg-rec="7" catchup-days="7",Страшное HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/strashnoe-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="shokiruschee-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/kinopokaz-hd1.png" tvg-rec="7" catchup-days="7",Шокирующее HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/shokiruschee-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinouzhas-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/kinouzhas-hd.png" tvg-rec="7" catchup-days="7",Киноужас HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinouzhas-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="scream-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/b16c9ba3a63207910785731d7c4b70a2.png" tvg-rec="7" catchup-days="7",Scream HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/scream-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="hct" tvg-logo="https://af-play.com/storage/images/channel_logos/hct.png" tvg-rec="7" catchup-days="7",НСТ
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/hct/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="russkaja-comedija" tvg-logo="https://af-play.com/storage/images/channel_logos/russkaja-comedija.png" tvg-rec="7" catchup-days="7",Комедия
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/russkaja-comedija/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kinokomedia-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/6f67cd3a02891dfc6ea2191fe1ab4061.png" tvg-rec="7" catchup-days="7",Кинокомедия HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kinokomedia-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="komedijnoe-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/kinopokaz-hd2.png" tvg-rec="7" catchup-days="7",Комедийное HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/komedijnoe-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="comedy-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/2d2e7d040499ea0e99c3b10e03d78837.png" tvg-rec="7" catchup-days="7",Камеди HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/comedy-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="amedia-premium-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/efa94993651b79c41c95faf4a44cbf7f.png" tvg-rec="7" catchup-days="7",AMEDIA Premium HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/amedia-premium-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="amedia-hit-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/5fbcf1bbd1d659fee017450688811c41.png" tvg-rec="7" catchup-days="7",AMEDIA HIT HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/amedia-hit-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="amedia1-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/e86efff223f8aae140db553d06f82a8b.png" tvg-rec="7" catchup-days="7",A1 HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/amedia1-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="amedia-2-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/76af6fa2dfa836234aacda7666b4a5f3.png" tvg-rec="7" catchup-days="7",A2 HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/amedia-2-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="fox-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/32c6f2d4723ec97f2ba02ebc2cfd6df9.png" tvg-rec="7" catchup-days="7",FX HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/fox-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="fox-life-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/0575159759057d5428063db685f68c5e.png" tvg-rec="7" catchup-days="7",FX Life HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/fox-life-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="set-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/58794f27daa109cb050cbfe5f915e1da.png" tvg-rec="7" catchup-days="7",Red HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/set-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="sci-fi-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/21118c81f39df4bd2c9ee05395b336d1.png" tvg-rec="7" catchup-days="7",Sci-Fi HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/sci-fi-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="black-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/719607b77ea356f5fc03aae023e9b17a.png" tvg-rec="7" catchup-days="7",Black HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/black-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="tv-xxi-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/1de92d3fd85071c9ada51170432e2f7a.png" tvg-rec="7" catchup-days="7",ТВ21 HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/tv-xxi-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="cinema-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/6cbe01e0b6b9be4b2e4f55c579d81c4c.png" tvg-rec="7" catchup-days="7",Cinema HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/cinema-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="mosfilm-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/a842d04a1cf1ff2c1c2b6a650fd09f07.png" tvg-rec="7" catchup-days="7",Мосфильм HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/mosfilm-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="lubimoe-kino-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/7d51daee59d049ef24f519640c294327.png" tvg-rec="7" catchup-days="7",Любимое Кино HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/lubimoe-kino-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="sovetskaya-kinoclassica-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/8d2bccd687dcacd8b0b31b03f64691db.png" tvg-rec="7" catchup-days="7",Советская Киноклассика HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/sovetskaya-kinoclassica-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="classica-kino-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/ac9c167bad131fddd48b2c7221da71ff.png" tvg-rec="7" catchup-days="7",Классика Кино HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/classica-kino-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="rodnoje_kino" tvg-logo="https://af-play.com/storage/images/channel_logos/rodnoje_kino.png" tvg-rec="7" catchup-days="7",Родное кино
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/rodnoje_kino/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="patriot" tvg-logo="https://af-play.com/storage/images/channel_logos/cbad1931fb3daefd23d1490f10ec44b0.png" tvg-rec="7" catchup-days="7",Патриот
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/patriot/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="pobeda-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/f2c06ff7e858f616816577fa49c7a343.png" tvg-rec="7" catchup-days="7",Победа HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/pobeda-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="den-pobedy-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/26bb13bac69ef1b761d51f3197f410eb.png" tvg-rec="7" catchup-days="7",День Победы HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/den-pobedy-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="nashe-nasledie-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/4be62ea6e1998eac29f5b00895210f96.png" tvg-rec="7" catchup-days="7",Наше наследие HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/nashe-nasledie-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="nashe-novoe-kino-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/67c9c3b0475f8d103584c948f8bf57e2.png" tvg-rec="7" catchup-days="7",Наше новое кино HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/nashe-novoe-kino-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="russkij-bestseller" tvg-logo="https://af-play.com/storage/images/channel_logos/russkij-bestseller.png" tvg-rec="7" catchup-days="7",Русский Бестселлер
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/russkij-bestseller/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="telekafe-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/b4c7b5ea3ab84c25594da0ad998a59a1.png" tvg-rec="7" catchup-days="7",Телекафе HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/telekafe-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="dom-kino-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/5089141aba4d38847b53b2d37e9ed082.png" tvg-rec="7" catchup-days="7",Дом Кино HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/dom-kino-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="dom-kino-premium-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/dom-kino-premium-hd.png" tvg-rec="7" catchup-days="7",Дом Кино Премиум HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/dom-kino-premium-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="russkij-roman-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/55142d88db2d6ad416874fb8283fb6aa.png" tvg-rec="7" catchup-days="7",Русский Роман HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/russkij-roman-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="russkij-detektiv" tvg-logo="https://af-play.com/storage/images/channel_logos/russkij-detektiv.png" tvg-rec="7" catchup-days="7",Русский Детектив
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/russkij-detektiv/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="russkij-iluzion-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/russkij-iluzion-hd.png" tvg-rec="7" catchup-days="7",Русский Иллюзион HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/russkij-iluzion-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="iluzion-plus-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/iluzion-plus-hd.png" tvg-rec="7" catchup-days="7",Иллюзион + HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/iluzion-plus-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="kriminalnoe-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/55cf38be6fbfc6f214c201a593d82f75.png" tvg-rec="7" catchup-days="7",Криминальное HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/kriminalnoe-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="feniks-plus-kino-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/c395cd2622011db9319b54209838458f.png" tvg-rec="7" catchup-days="7",Феникс+Кино HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/feniks-plus-kino-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="mir-seriala-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/84787ab81a489e2b77f4a0608c31cb67.png" tvg-rec="7" catchup-days="7",Мир Сериала HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/mir-seriala-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="romantichnoe-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/romantika.png" tvg-rec="7" catchup-days="7",Романтичное HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/romantichnoe-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="pro-lubov-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/99993b0e33d3feff124e1e21dbad6e24.png" tvg-rec="7" catchup-days="7",Про Любовь HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/pro-lubov-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="love-story-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/02be6435f56c135c9ddb9b68382b400b.png" tvg-rec="7" catchup-days="7",Лавстори HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/love-story-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="romance-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/0de312625186988b90d362f52aec38db.png" tvg-rec="7" catchup-days="7",Весна HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/romance-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="ntv-hit-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/870ee52002727858dde30ed2a128405f.png" tvg-rec="7" catchup-days="7",НТВ Хит HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/ntv-hit-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="ntv-serial-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/7a32f7fca674b122308ec7f57ac26a32.png" tvg-rec="7" catchup-days="7",НТВ Сериал HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/ntv-serial-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="nostalgia" tvg-logo="https://af-play.com/storage/images/channel_logos/nostalgia.png" tvg-rec="7" catchup-days="7",Ностальгия
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/nostalgia/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="retro" tvg-logo="https://af-play.com/storage/images/pack_logos/d4f0336bd785a082d196bc6751e26f96.png" tvg-rec="7" catchup-days="7",Ретро ТВ
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/retro/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="sapfir-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/1ca2ffac4e2c9ad974ef961897810d86.png" tvg-rec="7" catchup-days="7",Сапфир HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/sapfir-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="dorama-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/faa51db507ac48760dda596a19cd5090.png" tvg-rec="7" catchup-days="7",Дорама HD
+#EXTGRP:Кино
+http://bethoven.af-stream.com:8080/s/bhibwbye/dorama-hd/video.m3u8
+#EXTINF:0 group-title="Кино" tvg-id="timeless-dizi-channel-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/708af99
